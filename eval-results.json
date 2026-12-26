@@ -1,0 +1,12 @@
+{
+  "totalIntents": 40,
+  "passed": 40,
+  "failed": 0,
+  "taskSuccessRate": "100.0%",
+  "constraintViolations": 0,
+  "avgToolCalls": 5.25,
+  "avgLatencyMs": 4.6,
+  "totalCostUsd": 0,
+  "mode": "deterministic",
+  "failures": []
+}
